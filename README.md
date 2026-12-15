@@ -241,8 +241,8 @@ The models would require further testing before being used in a live supply chai
 
 ## Project Files
 
-- `dataco_analysis.py` - Python script containing data preparation, exploratory analysis and predictive modelling.
-- `Outputs/` - Visualisations generated during the analysis.
+- dataco_analysis.py - Python script containing data preparation, exploratory analysis and predictive modelling.
+- Outputs/ - Visualisations generated during the analysis.
 
 The original dataset is available through Kaggle and is not included in this repository.
 
