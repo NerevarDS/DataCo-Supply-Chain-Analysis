@@ -184,7 +184,7 @@ The most important features included:
 | Second Class Shipping | 0.052 |
 | Order Item Quantity | 0.045 |
 
-Shipping-related variables had the highest importance scores.
+Shipping related variables had the highest importance scores.
 
 However, scheduled shipping days and shipping method were closely related, which makes interpreting their individual importance more difficult.
 
